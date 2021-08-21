@@ -20,4 +20,17 @@ The spawn room barriers are meshes tied to func_respawnroomvisualizer entities. 
 
 # Adding Control Points
 
-WIP
+To add a control point to your map, you need two entities: a control point object and a capture area trigger.
+
+The control point object is a team_control_point. Create one and give it a name, a default owner and a control point index. You can also tweak the capture time. Every control point in your map needs to have a different index and they should be in order from one team's last point to the other team's last point. Which team is first and which is last doesn't matter. The starting index of the points doesn't matter either as long as they're in order.
+
+![A view of the object property menu in Source 2's map editor Hammer. The selected object is called "team_control_point". The properties "Name", "Default Owner" and "Control Point Index" have been highlighted with red arrows.](https://i.imgur.com/NGNUg0D.png)
+
+Then create a trigger_capture_area mesh for the capture area trigger. Put the name of the team_control_point into the Control Point property to tie the trigger to the correct control point.
+
+![A view of the object property menu in Source 2's map editor Hammer. The selected object is called "trigger_capture_area". The property "Control Point" has been highlighted with a red arrow.](https://i.imgur.com/wK0hXxs.png)
+
+Now the control point should work! The gamemode automatically detects control points in maps and orders and locks them appropriately. Points are locked at round start if they belong to a team and don't have an adjacent point belonging to the other team, or if they're unassigned and only have unassigned points around them.
+
+A team automatically wins if they own every control point after a new control point capture.
+
