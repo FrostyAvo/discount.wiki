@@ -1,6 +1,6 @@
 # Editing existing weapons
 
-Each weapon has its own .weapon file in data\weapons. They can be edited using the inspector in the dev tools.
+Each weapon has its own .weapon file in data/weapons. They can be edited using the inspector in the dev tools.
 
 ![A red arrow pointing at the inspector button in the Source 2 dev tools window.](https://i.imgur.com/PdwxUgC.png)
 
@@ -11,6 +11,10 @@ You can also find the weapon files through the asset browser and click on them t
 In the inspector you can modify the parameters of the weapon that you selected. Any changes you make will immediately show up in-game when you save the file.
 
 ![The Source 2 dev tool inspector showing the parameters of a shotgun weapon.](https://i.imgur.com/YiSEur0.png)
+
+# Where's the Dispenser Builder?
+
+The Dispenser Builder is a special hardcoded weapon that's given to any class with the "Buildings" special ability in their class file. To edit it, you have to edit the DispenserBuilder.cs code file.
 
 # Adding new weapons
 
