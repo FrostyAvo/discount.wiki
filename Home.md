@@ -8,4 +8,6 @@ Here you'll find guides on how to edit parts of the gamemode to make your own cu
 
 ## Coding
 
+[Changing Team Names and Colors](https://github.com/FrostyAvo/discount/wiki/Changing-Team-Names-and-Colors)
+
 ## Mapping
