@@ -12,9 +12,9 @@ In the inspector you can modify the parameters of the weapon that you selected. 
 
 ![The Source 2 dev tool inspector showing the parameters of a shotgun weapon.](https://i.imgur.com/YiSEur0.png)
 
-# Where's the Dispenser Builder?
+# Where are the building tools?
 
-The Dispenser Builder is a special hardcoded weapon that's given to any class with the "Buildings" special ability in their class file. To edit it, you have to edit the DispenserBuilder.cs code file.
+The building tools are special hardcoded weapons that are given to any class with the "Buildings" special ability in their class file. To edit them, you have to edit their respective code files in code/weapons.
 
 # Adding new weapons
 
